@@ -1,0 +1,101 @@
+CLOUD SERVICES AGREEMENT
+
+This Cloud Services Agreement (the "Agreement") is made on 1 March 2026 between
+
+Spree Capital Bank AG, Friedrichstraße 100, 10117 Berlin, Germany (the "Customer"), and
+
+Nimbus Hosting GmbH, Am Speicher 7, 20457 Hamburg, Germany (the "Supplier").
+
+WHEREAS the Customer is a credit institution subject to Regulation (EU) 2022/2554 (DORA) and wishes to procure ICT services from the Supplier supporting critical or important functions.
+
+1. Definitions
+
+1.1 "Confidential Information" means all information disclosed by one party to the other in connection with this Agreement, whether before or after the Effective Date, that is marked as confidential or would reasonably be regarded as confidential.
+
+1.2 "Customer Data" means all data, including personal data, uploaded to or processed by the Services on behalf of the Customer.
+
+1.3 "Services" means the infrastructure-as-a-service and managed database services described in Schedule 1.
+
+1.4 "Effective Date" means 1 March 2026.
+
+2. Term and Renewal
+
+2.1 This Agreement commences on the Effective Date and continues for an initial term of three (3) years (the "Initial Term").
+
+2.2 Thereafter this Agreement renews automatically for successive periods of twelve (12) months unless either party gives written notice of non-renewal at least ninety (90) days before the end of the then-current term.
+
+3. Fees and Payment
+
+3.1 The Customer shall pay the fees set out in Schedule 2. The Supplier shall invoice monthly in arrears.
+
+3.2 Invoices are payable within thirty (30) days of receipt. Late payments bear interest at nine percentage points above the base rate pursuant to § 288 BGB.
+
+3.3 The Supplier may increase the fees once per contract year by no more than the change in the German consumer price index, with at least sixty (60) days written notice.4. Service Levels
+
+4.1 The Supplier shall make the Services available 99.95% of the time in each calendar month, measured as described in Schedule 1.
+
+4.2 If availability falls below the service level, the Customer is entitled to service credits as follows:
+(a) below 99.95% but at or above 99.5%: 5% of the monthly fee;
+(b) below 99.5% but at or above 99.0%: 10% of the monthly fee;
+(c) below 99.0%: 25% of the monthly fee.
+
+5. Data Location and Security
+
+5.1 The Supplier shall store and process Customer Data exclusively in data centres located in the European Union, namely Frankfurt am Main and Amsterdam. The Supplier shall notify the Customer at least
+30 days in advance of any intended change of processing location.
+
+5.2 The Supplier shall implement and maintain the security measures set out in Schedule 3, which shall comply at minimum with ISO/IEC 27001.
+
+5.3 The Supplier shall notify the Customer of any ICT-related incident affecting the Services without undue delay and in any event within four (4) hours of becoming aware of it.
+
+6. Audit and Access Rights
+
+6.1 The Customer, its auditors and any competent authority (including BaFin and the European Central Bank) shall have unrestricted rights of access, inspection and audit in relation to the Services, including on-site inspections at the Supplier's premises.
+
+6.2 The Supplier shall cooperate fully with any such audit and shall not charge additional fees for audits required by a competent authority.
+
+7. Limitation of Liability
+
+7.1 Neither party limits its liability for death or personal injury caused by negligence, fraud, or wilful misconduct.
+
+7.2 Subject to clause 7.1, each party's total aggregate liability under this Agreement in any contract year shall not exceed the greater of (i) the fees paid in the twelve (12) months preceding the claim and (ii) EUR 250,000.
+
+7.3 Neither party shall be liable for indirect or consequential loss, including loss of profits, save that this clause 7.3 shall not apply to a breach of clause 9 (Confidentiality) or to losses arising from a breach of clause 5 (Data Location and Security).8. Termination
+
+8.1 Either party may terminate this Agreement for material breach if the breach is not remedied within thirty (30) days of written notice.
+
+8.2 The Customer may terminate this Agreement with immediate effect where:
+(a) the Supplier breaches applicable laws, regulations or contractual terms;
+(b) circumstances are identified that are deemed capable of altering the performance of the functions provided;
+(c) the Supplier's risk management of ICT risk shows weaknesses, including in the security and integrity of Customer Data; or
+(d) a competent authority can no longer effectively supervise the Customer as a result of this Agreement.
+
+8.3 Exit. On termination the Supplier shall provide transition assistance for up to twelve (12) months and shall return all Customer Data in a commonly used, machine-readable format, after which it shall securely delete all copies.
+
+9. Confidentiality
+
+Each party shall keep the other party's Confidential Information confidential and shall not disclose it except to its employees, auditors and professional advisers who need to know it, or as required by law or a competent authority.
+
+10. Subcontracting
+
+The Supplier shall not subcontract any part of the Services supporting critical or important functions without the Customer's prior written consent.
+
+11. Governing Law and Jurisdiction
+
+This Agreement is governed by the laws of the Federal Republic of Germany. The courts of Berlin shall have exclusive jurisdiction.
+
+Schedule 1 Service Description
+
+1. Infrastructure
+
+Virtual machines, block storage and object storage in the regions eu-central (Frankfurt) and eu-west (Amsterdam).
+
+2. Managed Databases
+
+Managed PostgreSQL 17 with point-in-time recovery of at least 14 days and daily encrypted backups replicated across both regions.
+
+Schedule 2 Fees
+
+1. Fees
+
+Base platform fee: EUR 18,500 per month. Managed databases: EUR 2,100 per cluster per month.

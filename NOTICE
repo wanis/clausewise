@@ -1,0 +1,26 @@
+Clausewise
+Copyright 2026 Mažvydas Skuodas
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material
+--------------------
+
+Contract Understanding Atticus Dataset (CUAD), by The Atticus Project
+  https://www.atticusprojectai.org/cuad
+  Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+  Files in evals/golden/ and evals/results/ contain excerpts of CUAD contracts
+  and labels derived from CUAD annotations. They were selected, shortened and
+  combined with new questions, labels and model outputs. The full dataset is not
+  included in this repository. These excerpts stay under CC BY 4.0.
+
+  Hendrycks, D., Burns, C., Chen, A., Ball, S. (2021). CUAD: An Expert-Annotated
+  NLP Dataset for Legal Contract Review. arXiv:2103.06268.
+
+Regulation (EU) 2022/2554 (DORA)
+  Some evaluation files and playbooks quote or paraphrase the regulation.
+  Source: EUR-Lex, https://eur-lex.europa.eu/eli/reg/2022/2554/oj
+  Only the version published in the Official Journal is authentic.
+
+The contracts in seed/contracts/ are fictional and were written for this project.

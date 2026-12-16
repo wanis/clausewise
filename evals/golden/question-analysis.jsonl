@@ -1,0 +1,30 @@
+{"id":"cv-insurance-nimbus","scope":"cloudVendor","question":"What insurance does Nimbus have to carry?","type":"obligation_of_party","subject":"Nimbus Hosting GmbH"}
+{"id":"cv-insurance-spree","scope":"cloudVendor","question":"What insurance does Spree Capital Bank AG have to carry?","type":"obligation_of_party","subject":"Spree Capital Bank AG"}
+{"id":"cv-insurance-dora","scope":"cloudVendor","question":"What insurance does DORA require?","type":"lookup","alt":["obligation_of_party"],"subject":null}
+{"id":"cv-tlpt-tester","scope":"cloudVendor","question":"Is Nimbus counts as tester for TLPT?","type":"applicability","subject":"Nimbus Hosting GmbH"}
+{"id":"cv-incident-report","scope":"cloudVendor","question":"How quickly must Nimbus report an ICT incident to Spree?","type":"obligation_of_party","alt":["lookup"],"subject":"Nimbus Hosting GmbH","gold":"5 Data Location and Security > 5.2"}
+{"id":"cv-audit-premises","scope":"cloudVendor","question":"Can Spree audit Nimbus's premises?","type":"lookup","alt":["obligation_of_party"],"subject":"Spree Capital Bank AG","gold":"6 Audit and Access Rights"}
+{"id":"cv-max-damages","scope":"cloudVendor","question":"What is the most Nimbus could have to pay in damages in one contract year?","type":"calculation","alt":["lookup"],"subject":"Nimbus Hosting GmbH","gold":"7 Limitation of Liability > 7.1"}
+{"id":"cv-monthly-fee-bank","scope":"cloudVendor","question":"How much does the bank pay per month for the platform?","type":"lookup","alt":["obligation_of_party"],"subject":"Spree Capital Bank AG","gold":"Schedule 2"}
+{"id":"cv-governing-law","scope":"cloudVendor","question":"What law governs the agreement?","type":"lookup","subject":null}
+{"id":"cv-termination-convenience","scope":"cloudVendor","question":"Can either party terminate for convenience?","type":"lookup","subject":null}
+{"id":"cv-data-location-supplier","scope":"cloudVendor","question":"Where must the Supplier store Customer Data?","type":"obligation_of_party","subject":"Nimbus Hosting GmbH","gold":"5 Data Location and Security > 5.1"}
+{"id":"cv-dora-applies-spree","scope":"cloudVendor","question":"Does DORA apply to Spree Capital Bank?","type":"applicability","subject":"Spree Capital Bank AG"}
+{"id":"cv-critical-provider","scope":"cloudVendor","question":"Is the cloud provider a critical ICT third-party service provider under DORA?","type":"applicability","subject":"Nimbus Hosting GmbH"}
+{"id":"cv-yearly-base-fee","scope":"cloudVendor","question":"What is the total yearly cost of the base platform fee?","type":"calculation","subject":null}
+{"id":"cv-cap-vs-dora","scope":"cloudVendor","question":"How does the liability cap in the Nimbus agreement compare with what DORA requires?","type":"comparison","subject":null}
+{"id":"cv-who-parties","scope":"cloudVendor","question":"Who are the parties to the cloud agreement?","type":"lookup","subject":null}
+{"id":"cv-dora-contract-terms","scope":"cloudVendor","question":"What does DORA say a financial entity must put in its ICT contracts?","type":"lookup","alt":["obligation_of_party"],"subject":null}
+{"id":"cv-subcontract-approval","scope":"cloudVendor","question":"Must Nimbus get approval before subcontracting?","type":"obligation_of_party","subject":"Nimbus Hosting GmbH","gold":"10 Subcontracting"}
+{"id":"cv-customer-data-end","scope":"cloudVendor","question":"What happens to Customer Data when the agreement ends?","type":"lookup","subject":null}
+{"id":"cv-renewal-notice-spree","scope":"cloudVendor","question":"How much notice does Spree need to give to stop the renewal?","type":"lookup","alt":["obligation_of_party"],"subject":"Spree Capital Bank AG","gold":"2 Term and Renewal"}
+{"id":"pivx-indemnity-cap","scope":"adianutrition-inc-04-01-2005-ex-10-d2-reseller-agreement.txt","question":"Is PivX's IP indemnity capped?","type":"lookup","alt":["applicability"],"subject":"PivX Corporation"}
+{"id":"pivx-detto-pay","scope":"adianutrition-inc-04-01-2005-ex-10-d2-reseller-agreement.txt","question":"What must Detto pay PivX for each licence?","type":"obligation_of_party","alt":["lookup"],"subject":"Detto Technologies"}
+{"id":"apollo-who-manufactures","scope":"apollo-endosurgery-manufacturing-and-supply-agreement.txt","question":"Who manufactures the products?","type":"lookup","subject":null}
+{"id":"apollo-lost-profits","scope":"apollo-endosurgery-manufacturing-and-supply-agreement.txt","question":"Can Apollo recover lost profits for a confidentiality breach?","type":"lookup","alt":["applicability"],"subject":"Apollo Endosurgery"}
+{"id":"adams-pay-watson","scope":"adamsgolfinc-03-21-2005-ex-10-17-endorsement-agreement.txt","question":"How much does Adams Golf pay Tom Watson each year?","type":"lookup","alt":["obligation_of_party","calculation"],"subject":"ADAMS GOLF, LTD."}
+{"id":"adams-consultant-duties","scope":"adamsgolfinc-03-21-2005-ex-10-17-endorsement-agreement.txt","question":"What must the consultant do to promote the products?","type":"obligation_of_party","subject":"TOM WATSON"}
+{"id":"falcon-keep-secret","scope":"falcon","question":"What must Falcon Analytics keep secret?","type":"obligation_of_party","subject":"Falcon Analytics GmbH"}
+{"id":"allied-newegg-gets","scope":"alliedesportsentertainmentinc-20190815-8-k-ex-10-34-11788308.txt","question":"What does Newegg get as sponsor?","type":"lookup","subject":"Newegg Inc."}
+{"id":"hanover-who-hosts","scope":"americasshoppingmallinc-12-10-1999-ex-10-2-site-development-.txt","question":"Who hosts the web site?","type":"lookup","subject":null}
+{"id":"hanover-fees-owed","scope":"americasshoppingmallinc-12-10-1999-ex-10-2-site-development-.txt","question":"What fees does the Company owe HDI?","type":"obligation_of_party","alt":["lookup"],"subject":"The Deerskin Companies, Inc."}

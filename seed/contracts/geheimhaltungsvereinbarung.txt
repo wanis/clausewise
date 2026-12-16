@@ -1,0 +1,25 @@
+GEHEIMHALTUNGSVEREINBARUNG
+
+zwischen der Spree Capital Bank AG, Berlin ("Bank") und der Falcon Analytics GmbH, München ("Empfänger").
+
+§ 1 Vertrauliche Informationen
+
+(1) Vertrauliche Informationen sind alle Informationen, die der Empfänger im Zusammenhang mit dem Projekt Falcon erhält.
+
+(2) Nicht vertraulich sind Informationen, die öffentlich bekannt sind oder dem Empfänger bereits vorher bekannt waren.
+
+§ 2 Pflichten des Empfängers
+
+Der Empfänger verpflichtet sich, die Vertraulichen Informationen streng geheim zu halten und ausschließlich für die Prüfung der Transaktion zu verwenden.
+
+§ 3 Haftungsbeschränkung und Vertragsstrafe
+
+Für jeden Fall der schuldhaften Zuwiderhandlung zahlt der Empfänger eine Vertragsstrafe in Höhe von EUR 50.000. Die Geltendmachung eines weitergehenden Schadens bleibt vorbehalten.
+
+§ 4 Laufzeit
+
+Diese Vereinbarung gilt für drei Jahre ab Unterzeichnung.
+
+§ 5 Anwendbares Recht, Gerichtsstand
+
+Es gilt deutsches Recht. Gerichtsstand ist Berlin.
